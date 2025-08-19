@@ -1,0 +1,1 @@
+String uri = "192.168.1.67:3000"; //:3000 is the portother number is ip adresss
