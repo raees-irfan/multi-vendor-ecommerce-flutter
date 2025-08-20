@@ -11,7 +11,7 @@ class MainScreen extends StatefulWidget {
     
     HomeScreen(), 
     FavouriteScreen(), 
-    StoreScreen(), 
+    StoresScreen(), 
     CartScreen(), 
     UserScreen()
   ];
